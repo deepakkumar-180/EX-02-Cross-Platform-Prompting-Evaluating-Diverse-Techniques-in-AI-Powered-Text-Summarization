@@ -234,6 +234,7 @@ Blockchain uses connected blocks, cryptographic hashes, and network verification
 # COMPARISION TABLE
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/cda232fa-b3cb-45a6-b90a-fdc975a914fe" />
 # RESULT
+
 The experiment was successfully completed by evaluating four prompting techniques (Zero-Shot, Few-Shot, Chain-of-Thought, and Role-Based) across four AI platforms (ChatGPT, Google Gemini, Claude, and Microsoft Copilot) for text summarization.
 
 The generated summaries were compared based on accuracy, coherence, simplicity, and speed. The results showed that each prompting technique has different advantages. ChatGPT with Role-Based Prompting was selected as the best overall combination because it generated clear, well-organized, accurate, and student-friendly summaries of Blockchain Technology.
