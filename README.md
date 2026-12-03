@@ -145,3 +145,46 @@ Blockchain is useful in finance, healthcare, supply chain management, and digita
 <P>Blockchain works like a shared digital notebook. Every participant can maintain a copy of the notebook, and new information is added only after verification.
 
 The information is stored in blocks connected using cryptographic hashes. This makes unauthorized changes easy to detect. Blockchain is used in banking, product tracking, healthcare, and digital agreements.</P>
+# CLAUDE – Prompting Techniques
+<H4>A. Zero-Shot Prompting</H4>
+<H4>Prompt:</H4>
+<H5>"Write a short and accurate summary of Blockchain Technology for undergraduate students."</H5>
+<H4>Generated Output:</H4>
+<P>Blockchain is a distributed digital ledger that securely records transactions across multiple computers. It stores information in blocks connected through cryptographic hashes. Network nodes validate transactions using consensus mechanisms such as Proof of Work and Proof of Stake. Its major benefits include decentralization, transparency, security, and immutability. Applications include cryptocurrency, healthcare, smart contracts, and supply chain management.</P>
+<H4>B. Few-Shot Prompting</H4>
+<H4>Prompt:</H4>
+<H5>Example 1:
+
+Topic: Artificial Intelligence
+
+Summary: AI enables machines to simulate human intelligence.
+
+Example 2:
+
+Topic: Cloud Computing
+
+Summary: Cloud computing provides internet-based storage and computing services.
+
+Write a similar summary for Blockchain Technology.</H5>
+<H4>Generated Output:</H4>
+<P>Topic: Blockchain Technology
+
+Summary: Blockchain is a decentralized digital record system that stores transactions in connected blocks. It uses cryptography and network consensus to maintain secure and reliable records. It is useful in finance, healthcare, and supply chain management.</P>
+<H4>C. Chain-of-Thought Prompting</H4>
+<H4>Prompt:</H4>
+<H5>"Consider the definition, architecture, working process, security features, and applications of blockchain. Organize these points and write a logical summary."</H5>
+<H4>Generated Output:</H4>
+<P>Blockchain is a distributed technology that maintains digital records across multiple computers. Transactions are stored in blocks containing data and cryptographic hashes.
+
+Each block connects to the previous block, forming a secure chain. Network nodes verify transactions through consensus mechanisms before adding new blocks.
+
+This process provides decentralization, transparency, and protection against unauthorized modifications. Blockchain has applications in cryptocurrency, healthcare, digital contracts, and product tracking.</P>
+<H4>D. Role-Based Prompting</H4>
+<H4>Prompt:</H4>
+<H5>"You are a university lecturer. Explain Blockchain Technology to first-year computer science students using easy language and practical examples."</H5>
+<H4>Generated Output:</H4>
+<P>Blockchain is similar to a shared record book that cannot be easily changed without detection.
+
+For example, when a person sends cryptocurrency, the transaction is verified by computers in the network. Once approved, the information is stored in a block and linked to previous records.
+
+Blockchain provides secure transactions without depending entirely on a central authority. It is also used for tracking products and managing digital agreements.</P>
