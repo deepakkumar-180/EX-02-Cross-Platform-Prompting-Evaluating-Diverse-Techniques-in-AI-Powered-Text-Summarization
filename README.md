@@ -188,3 +188,46 @@ This process provides decentralization, transparency, and protection against una
 For example, when a person sends cryptocurrency, the transaction is verified by computers in the network. Once approved, the information is stored in a block and linked to previous records.
 
 Blockchain provides secure transactions without depending entirely on a central authority. It is also used for tracking products and managing digital agreements.</P>
+# MICROSOFT COPILOT – Prompting Techniques
+<H4>A. Zero-Shot Prompting</H4>
+<H4>Prompt:</H4>
+<H5>"Summarize Blockchain Technology in 100 words using simple English. Include its working, features, and applications."</H5>
+<H4>Generated Output:</H4>
+<P>Blockchain is a decentralized digital ledger that stores information in connected blocks. Each block contains transaction details and a unique cryptographic hash. Computers called nodes verify transactions using consensus mechanisms. This technology provides security, transparency, and immutability. It reduces the need for centralized authorities and supports trusted digital transactions. Blockchain is used in cryptocurrency, healthcare, smart contracts, and supply chain management.</P>
+<H4>B. Few-Shot Prompting</H4>
+<H4>Prompt:</H4>
+<H5>Example 1:
+
+Topic: AI
+
+Summary: AI allows computers to perform tasks requiring human intelligence.
+
+Example 2:
+
+Topic: IoT
+
+Summary: IoT connects physical devices to the internet for data sharing.
+
+Summarize Blockchain using the same format.</H5>
+<H4>Generated Output:</H4>
+<P>Topic: Blockchain
+
+Summary: Blockchain is a decentralized technology that securely stores information in connected blocks. It provides transparency, data protection, and reliable transaction verification.</P>
+<H4>C. Chain-of-Thought Prompting</H4>
+<H4>Prompt:</H4>
+<H5>"Identify the important blockchain concepts, arrange them in a logical order, and prepare an easy-to-understand summary for students."</H5>
+<H4>Generated Output:</H4>
+<P>Blockchain is a digital ledger that stores transactions securely. First, transaction information is collected in blocks. Each block receives a unique hash and is connected to the previous block.
+
+Next, network computers verify transactions through consensus mechanisms. Once approved, the block is added to the blockchain.
+
+This structure provides security, transparency, and decentralization. Blockchain is used in banking, healthcare, smart contracts, and supply chain management.</P>
+<H4>D. Role-Based Prompting</H4>
+<H4>Prompt:</H4>
+<H5>"Act as a computer science instructor and explain Blockchain Technology using simple examples suitable for undergraduate students."</H5>
+<H4>Generated Output:</H4>
+<P>Blockchain is a technology that stores information in a shared digital record book.
+
+For example, when a company sends a product to a customer, blockchain can record each stage of its journey. This allows participants to verify the product's movement.
+
+Blockchain uses connected blocks, cryptographic hashes, and network verification to protect information. It is useful in finance, healthcare, and supply chain management.</P>
