@@ -56,9 +56,45 @@ Thus, blockchain is an important technology that improves trust, security, and t
 # CHATGPT - PROMPTING RECHNIQUES
 <H4>A. Zero-Shot Prompting</H4>
 <H4>Prompt:</H4>
-```
-"Summarize the following article about Blockchain Technology in simple English for undergraduate students. Include its definition, working process, main features, and applications."
 
-```
+<H5>"Summarize the following article about Blockchain Technology in simple English for undergraduate students. Include its definition, working process, main features, and applications."</H5>
+
 <H4>Generated Output:</H4>
 <P>Blockchain is a digital ledger that stores information in blocks connected using cryptography. It operates through a decentralized network of computers called nodes. Each block contains transaction data and a unique hash that connects it to the previous block. Nodes verify transactions using consensus mechanisms such as Proof of Work and Proof of Stake. Blockchain provides security, transparency, and immutability. It is used in cryptocurrency, healthcare, supply chain management, and smart contracts.</P>
+<H4>B. Few-Shot Prompting</H4>
+<H4>Prompt:</H4>
+<H5>Example 1:
+
+Topic: Artificial Intelligence
+
+Summary: Artificial Intelligence enables computers to perform tasks that normally require human intelligence.
+
+Example 2:
+
+Topic: Cloud Computing
+
+Summary: Cloud Computing allows users to store and access data through the internet.
+
+"Now summarize Blockchain Technology using the same short and simple format."</H5>
+<H4>Generated Output:</H4>
+<P>Topic: Blockchain Technology
+
+Summary: Blockchain is a decentralized digital ledger that securely stores information in connected blocks. It uses cryptographic hashing and network validation to protect transactions. Its applications include cryptocurrency, healthcare, smart contracts, and supply chain management.</P>
+<H4>C. Chain-of-Thought Prompting</H4>
+<H4>Prompt:</H4>
+<H5>"Identify the important concepts in Blockchain Technology, including its definition, blocks, hashing, nodes, consensus mechanisms, advantages, and applications. Organize these concepts logically and provide a clear summary for undergraduate students."</H5>
+<H4>Generated Output:</H4>
+<P>Blockchain is a decentralized technology used to store and manage digital information securely. First, transactions are collected and stored in blocks. Each block contains data, a timestamp, and a unique hash. The blocks are connected using previous block hashes.
+
+Next, computers called nodes verify transactions through consensus mechanisms such as Proof of Work and Proof of Stake. After validation, transactions are added to the blockchain.
+
+Blockchain provides decentralization, security, transparency, and immutability. It is widely used in cryptocurrency, healthcare, smart contracts, and supply chain management.</P>
+<H4>D. Role-Based Prompting</H4>
+<H4>Prompt:</H4>
+<H5>"You are an experienced computer science teacher. Explain Blockchain Technology to undergraduate students using simple English, clear examples, and a short summary."</H5>
+<H4>Generated Output:</H4>
+<P>Blockchain is a digital record book that stores information securely. Imagine a classroom record book shared among many students. Everyone has a copy, and changes must be verified before they are accepted.
+
+Similarly, blockchain stores information in blocks connected through cryptographic hashes. Computers called nodes verify transactions before adding them to the chain.
+
+Its main advantages are security, transparency, and decentralization. For example, blockchain can help banks verify transactions and companies track products.</P>
