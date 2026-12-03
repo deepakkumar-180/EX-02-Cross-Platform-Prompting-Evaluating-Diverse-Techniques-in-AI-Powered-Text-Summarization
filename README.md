@@ -52,7 +52,7 @@ Blockchain is widely used in cryptocurrency, smart contracts, healthcare, supply
 
 Thus, blockchain is an important technology that improves trust, security, and transparency in digital transactions and information sharing.</p>
 
-## OUTPUT
+# OUTPUT
 # CHATGPT - PROMPTING RECHNIQUES
 <H4>A. Zero-Shot Prompting</H4>
 <H4>Prompt:</H4>
@@ -98,3 +98,50 @@ Blockchain provides decentralization, security, transparency, and immutability. 
 Similarly, blockchain stores information in blocks connected through cryptographic hashes. Computers called nodes verify transactions before adding them to the chain.
 
 Its main advantages are security, transparency, and decentralization. For example, blockchain can help banks verify transactions and companies track products.</P>
+# GOOGLE GEMINI – Prompting Techniques
+<H4>A. Zero-Shot Prompting</H4>
+<H4>Prompt:</H4>
+<H5>"Summarize the article about Blockchain Technology in simple English. Explain its working, features, and applications."</H5>
+<H4>Generated Output:</H4>
+<P>Blockchain is a distributed digital ledger that records transactions securely across multiple computers. Information is stored in blocks linked through cryptographic hashes. Network participants called nodes verify transactions using consensus mechanisms. Blockchain provides decentralization, transparency, security, and immutability. It is used in digital currencies, healthcare, smart contracts, and supply chain management.</P>
+<H4>B. Few-Shot Prompting</H4>
+<H4>Prompt:</H4>
+<H5>Example 1:
+
+Topic: Artificial Intelligence
+
+Summary: AI enables machines to perform intelligent tasks.
+
+Example 2:
+
+Topic: Cloud Computing
+
+Summary: Cloud computing provides online storage and computing services.
+
+Summarize Blockchain Technology in the same format.</H5>
+<H4>Generated Output:</H4>
+<P>Topic: Blockchain Technology
+
+Summary: Blockchain is a decentralized system that records information in connected blocks. It uses cryptographic security and network verification to maintain trustworthy records. It supports cryptocurrency, smart contracts, healthcare, and supply chain applications.</P>
+<H4>C. Chain-of-Thought Prompting</H4>
+<H4>Prompt:</H4>
+<H5>"Identify the main concepts of Blockchain Technology and organize them in a logical sequence before writing a student-friendly summary."</H5>
+<H4>Generated Output:</H4>
+<P>Blockchain is a decentralized digital ledger used to record transactions securely.
+- Blocks store transaction information.
+  
+- Hashes connect blocks and protect data.
+  
+- Nodes maintain copies of the blockchain.
+  
+- Consensus mechanisms validate transactions.
+  
+- Decentralization removes dependence on a central authority.
+Blockchain is useful in finance, healthcare, supply chain management, and digital contracts. It improves transparency and security in digital transactions.</P>
+<H4>D. Role-Based Prompting</H4>
+<H4>Prompt:</H4>
+<H5>"Act as a college computer science professor and explain Blockchain Technology to beginners with a simple real-world example."</H5>
+<H4>Generated Output:</H4>
+<P>Blockchain works like a shared digital notebook. Every participant can maintain a copy of the notebook, and new information is added only after verification.
+
+The information is stored in blocks connected using cryptographic hashes. This makes unauthorized changes easy to detect. Blockchain is used in banking, product tracking, healthcare, and digital agreements.</P>
