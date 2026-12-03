@@ -233,6 +233,7 @@ For example, when a company sends a product to a customer, blockchain can record
 Blockchain uses connected blocks, cryptographic hashes, and network verification to protect information. It is useful in finance, healthcare, and supply chain management.</P>
 # COMPARISION TABLE
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/cda232fa-b3cb-45a6-b90a-fdc975a914fe" />
+
 # RESULT
 
 The experiment was successfully completed by evaluating four prompting techniques (Zero-Shot, Few-Shot, Chain-of-Thought, and Role-Based) across four AI platforms (ChatGPT, Google Gemini, Claude, and Microsoft Copilot) for text summarization.
