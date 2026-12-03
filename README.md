@@ -231,3 +231,4 @@ This structure provides security, transparency, and decentralization. Blockchain
 For example, when a company sends a product to a customer, blockchain can record each stage of its journey. This allows participants to verify the product's movement.
 
 Blockchain uses connected blocks, cryptographic hashes, and network verification to protect information. It is useful in finance, healthcare, and supply chain management.</P>
+# COMPARISION TABLE
