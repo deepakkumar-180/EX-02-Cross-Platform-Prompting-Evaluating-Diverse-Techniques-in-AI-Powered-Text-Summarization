@@ -17,180 +17,48 @@ Simplicity
 
 Speed
 ## Algorithm
+1.Start the experiment.
+
+2.Select the technical article on Blockchain Technology.
+
+3.Choose four AI platforms: ChatGPT, Gemini, Claude, and Copilot.
+
+4.Apply Zero-Shot Prompting to generate a summary without examples.
+
+5.Apply Few-Shot Prompting by providing sample summaries.
+
+6.Apply Chain-of-Thought Prompting by requesting an organized explanation of the important concepts.
+
+7.Apply Role-Based Prompting by assigning the AI the role of a computer science teacher.
+
+8.Generate summaries using each platform and prompting technique.
+
+9.Compare the generated summaries based on accuracy, coherence, simplicity, and speed.
+
+10.Prepare a comparison table and identify the best-performing combination.
+
+11.Display the final result.
+# INPUT ARTICLE:
+# Title: The Basics of Blockchain Technology
+<p>Blockchain is a distributed digital ledger that stores information in blocks connected using cryptography. It allows transactions to be recorded securely across a network of computers without depending on a central authority.
+
+Each block contains transaction data, a timestamp, its own unique hash, and the hash of the previous block. Hashing provides security because changing information in a block changes its hash, making unauthorized modifications detectable.
+
+Blockchain works through a peer-to-peer network of computers called nodes. These nodes maintain copies of the ledger and validate new transactions using consensus mechanisms such as Proof of Work (PoW) and Proof of Stake (PoS).
+
+The main characteristics of blockchain include decentralization, transparency, security, and immutability. Decentralization removes the need for a single controlling authority, while transparency allows participants to verify transactions. Cryptographic techniques protect information, and immutability makes recorded information difficult to modify.
+
+Blockchain is widely used in cryptocurrency, smart contracts, healthcare, supply chain management, and digital voting systems.
+
+Thus, blockchain is an important technology that improves trust, security, and transparency in digital transactions and information sharing.</p>
+
 ## OUTPUT
-<h1>CHAT GPT - Prompting Techniques in Generative AI</h1>
-<b>Prompting techniques are methods used to give instructions to Generative AI models such as ChatGPT. They help the AI understand the user's requirements and generate accurate, relevant, and useful responses. Four common prompting techniques are zero-shot, few-shot, chain-of-thought, and role-based prompting.</b>
-<h4>1. Zero-Shot Prompting</h4>
-<p>Definition: Zero-shot prompting is a technique in which the user asks the AI to perform a task without providing any examples.
-
-The AI uses the knowledge it learned during training to understand the instruction and generate an answer.
-
-Example prompt:
-
-“Explain the basics of blockchain technology in simple English.”
-
-Output:
-
-Blockchain is a digital system that stores information in blocks linked together securely. It is used in cryptocurrencies, banking, healthcare, and supply chain management.
-Advantages:
-- Simple and easy to use.
-- Saves time because no examples are required.
-- Suitable for general questions and simple tasks.
-- </p>
-<h4>2. Few-Shot Prompting</h4>
-<p>Definition: Few-shot prompting is a technique in which the user provides a few examples to the AI before asking it to perform a similar task.
-
-These examples help the AI understand the expected format, pattern, or style of the answer.
-
-Example prompt:
-
-Classify the following technologies:
-- Bitcoin — Cryptocurrency
-- Ethereum — Blockchain platform
-- Litecoin — ?
-Output:
-
-Litecoin — Cryptocurrency.
-
-In this example, the AI learns the expected classification pattern from the given examples and applies it to the new input.
-
-Advantages:
-- Improves consistency in responses.
-- Helps the AI follow a specific format.
-- Useful when a task requires examples to clarify the expected answer.
-Applications: Sentiment analysis, text classification, data extraction, and formatted content generation.</p>
-<h4>3. Chain-of-Thought Prompting</h4>
-<p>Definition: Chain-of-thought prompting encourages an AI model to work through intermediate reasoning steps when solving a complex problem.
-
-It is particularly useful for mathematical calculations, logical problems, and multi-step tasks. A user can ask the AI to explain the method used to reach an answer.
-
-Example prompt:
-
-“A student has 5 blocks of data, and each block contains 10 transactions. Calculate the total number of transactions. Explain the steps.”
-
-Output:
-
-Step 1: Number of blocks = 5.
-
-Step 2: Transactions in each block = 10.
-
-Step 3: Total transactions = 5 × 10 = 50.
-
-Therefore, the total number of transactions is 50.
-
-Advantages:
-- Helps organize complex problems into smaller steps.
-- Makes solutions easier to understand and check.
-- Supports mathematical and logical problem-solving.
-Applications: Mathematical problem-solving, logical reasoning, planning, and multi-step question answering.
-
-Note: A step-by-step explanation can help users understand a solution, but it does not guarantee that the answer is correct.</p>
-<h4>4. Role-Based Prompting</h4>
-<p>Definition: Role-based prompting is a technique in which the user assigns a specific role or identity to the AI to guide its response.
-
-The assigned role helps determine the tone, language, level of detail, and perspective of the answer.
-
-Example prompt:
-
-“You are an experienced computer science teacher. Explain blockchain technology to undergraduate students using simple English and real-world examples.”
-
-Output:
-
-Blockchain is a digital ledger that records transactions securely. Information is stored in blocks, and each block is connected to the previous one. For example, blockchain can help track products from manufacturers to customers.
-
-Advantages:
-- Produces answers suited to a particular audience.
-- Helps maintain a suitable tone and writing style.
-- Makes explanations more relevant to specific tasks.
-Applications: Education, technical writing, programming assistance, customer support, and professional content creation.</p>
-<h1>GOOGLE GEMINI -Prompting Techniques in Generative AI</h1>
-<h4>Zero-Shot Prompt</h4>
-<p>Zero-Shot Prompt Summarize the following article about “The Basics of Blockchain Technology”? At its core, blockchain is a distributed, immutable ledger that facilitates the process of recording transactions and tracking assets in a business network. While it gained mainstream fame as the engine behind Bitcoin, its implications stretch far beyond digital currency. To understand blockchain, one must look at its three defining characteristics: decentralization, transparency, and security through cryptography.How the Architecture WorksThe name "blockchain" is literal. Information is stored in blocks, and each block has a specific storage capacity. When a block is filled, it is closed and linked to the previously filled block, forming a chronological chain.Each block contains three essential elements:The Data: In a financial context, this includes the sender, receiver, and amount.The Hash: Think of this as a digital fingerprint. It is a unique alphanumeric string generated by a mathematical algorithm.The Hash of the Previous Block: This is the "glue" that creates the chain. Because each block references the one before it, any attempt to change a single bit of data in an old block would change its hash, causing a mismatch in all subsequent blocks and alerting the network to a security breach.The Power of DecentralizationIn traditional systems, we rely on centralized authorities—like a bank or a government—to verify transactions. If the bank’s database is hacked or corrupted, the system fails. Blockchain removes this "single point of failure" by using a Peer-to-Peer (P2P) network.Every participant (node) in the network has a copy of the entire ledger. For a new block to be added, the network must reach a consensus. This is often achieved through mechanisms like Proof of Work (PoW) or Proof of Stake (PoS), where nodes validate the data to ensure it is legitimate. This democratic process ensures that no single entity can control or manipulate the history of the data.Transparency vs. PrivacyOne of the most interesting paradoxes of blockchain is its balance of transparency and privacy. While the ledger is public (anyone can see the transaction history), the identities of the users are protected by public-key cryptography. Users are represented by "addresses" (complex strings of characters). This allows for a system where everyone can verify that a transaction occurred without necessarily knowing exactly who was behind it.Beyond CryptocurrencyWhile finance was the first "killer app" for blockchain, the technology is evolving into other sectors:Smart Contracts: These are self-executing contracts with the terms written directly into code, eliminating the need for intermediaries.Supply Chain: Companies can track products from the raw material stage to the shelf, ensuring authenticity and ethical sourcing.Healthcare: Securely sharing patient records between providers while maintaining strict privacy.ConclusionBlockchain is more than just a buzzword; it is a fundamental shift in how we handle trust in the digital age. By moving from "trust in institutions" to "trust in math and code," blockchain provides a framework for a more secure, transparent, and efficient global economy.</p>
-<h4>Few-Shot Prompt </h4>
-<p> Few-Shot Prompt Example 1 Topic: Artificial Intelligence Summary: Artificial Intelligence is a technology that enables machines to simulate human intelligence, learn from data, and perform tasks such as problem-solving and decision-making.
-
-Example 2 Topic: Cloud Computing Summary: Cloud computing allows users to store and access data and applications over the internet instead of local computers, providing flexibility, scalability, and lower costs.
-
-The Mechanism of Connectivity At its most basic level, IoT is about giving "dumb" objects a digital voice. Whether it is a smart thermostat in a residential home or a pressure sensor in a massive industrial pipeline, these devices collect raw data from their environment. This data is then transmitted via the cloud to a central management system. This connectivity allows for real-time monitoring and remote control, turning isolated hardware into an integrated, interactive ecosystem.
-
-Impact on Efficiency The true value of IoT lies in its ability to automate mundane tasks and provide insights that were previously invisible. In a "Smart City," IoT sensors can monitor traffic flow and adjust signal timing to reduce congestion. In healthcare, wearable devices can monitor a patient's heart rate and automatically alert a doctor if an anomaly is detected. By bridging the gap between the physical and digital worlds, IoT creates a more responsive and efficient environment.
-
-🤖 Machine Learning (ML) Summary: Machine Learning is a subset of Artificial Intelligence that focuses on the development of algorithms that allow computers to learn from and make predictions based on data, improving their accuracy over time without being explicitly programmed.
-
-The Learning Process Traditional programming relies on "if-then" logic provided by a human. In contrast, Machine Learning uses statistical models to find patterns in massive datasets. There are three primary types of learning:
-
-Supervised Learning: The model is trained on labeled data (e.g., teaching an AI to recognize a "cat" by showing it thousands of photos labeled "cat").
-
-Unsupervised Learning: The model looks for hidden patterns or clusters in data without pre-existing labels (e.g., grouping customers by purchasing habits).
-
-Reinforcement Learning: The model learns through trial and error, receiving "rewards" for correct actions (e.g., an AI learning to play a video game).
-
-The Feedback Loop The "Learning" in ML refers to the iterative optimization of the algorithm. As the system processes more data, it refines its internal parameters to reduce the margin of error. This is why your Netflix recommendations or Spotify playlists seem to get "smarter" the more you use the service; the algorithm is constantly updating its understanding of your preferences.
-
-⛓️ How They Converge The most powerful technological shifts happen when these two fields collide. IoT provides the "senses" (the data), while Machine Learning provides the "brain" (the analysis). For example, an IoT-enabled factory might collect vibration data from a machine, and a Machine Learning model can analyze that data to predict exactly when the machine will fail—a concept known as Predictive Maintenance. Together, they transform raw data into actionable intelligence.</p>
-<h4> Chain-of-Thought Prompt</h4>
-<p>Chain-of-Thought Prompt First identify the main ideas such as the definition of blockchain, how it works, key components (blocks, nodes, and hashing), and its advantages. Then think through these points step by step and organize them logically. Finally, write a clear 500-word summary explaining the basics of blockchain technology?
-
-The Basics of Blockchain Technology
-At its most fundamental level, blockchain is a distributed ledger technology (DLT) that allows data to be stored globally on thousands of servers while letting anyone on the network see everyone else's entries in near real-time. This makes it difficult for one user to gain control over the network or to game the system. To understand blockchain, one must move away from the image of a "file" stored on a single computer and instead imagine a shared, digital record book that is constantly synchronized.
-
-The Anatomy of a Block The "chain" is made up of individual blocks of data. Each block contains three things: the data (such as a transaction record), a unique identifier called a hash, and the hash of the previous block in the chain.
-
-The hash is the most critical security component. Generated by complex mathematical algorithms, a hash acts like a digital fingerprint. If even a single character within a block is changed, the hash changes entirely. Because each block contains the hash of the previous one, changing a block would "break" the chain, as all subsequent blocks would now point to an invalid fingerprint. This creates an immutable record; once data is written, it is effectively permanent.
-
-The Power of Nodes and Consensus A blockchain does not live on a central server owned by a bank or a government. Instead, it exists on nodes—individual computers spread across the globe that each hold a full copy of the ledger.
-
-When a new transaction occurs, it is broadcast to these nodes. For the transaction to be added to the chain, the network must reach a consensus. This is a collective agreement among nodes that the transaction is valid. Unlike a traditional bank, where one entity decides which transactions are "real," blockchain uses math-based protocols (like Proof of Work) to ensure that every entry is legitimate. This decentralization ensures that the system remains functional even if several nodes go offline or are attacked.
-
-Why Blockchain Matters The advantages of this architecture are transformative. First, it offers unparalleled transparency; because the ledger is public, any participant can audit the trail of transactions. Second, it provides enhanced security. To hack a blockchain, one would have to alter every block in the chain across more than 50% of the nodes simultaneously—a feat that is computationally and financially nearly impossible.
-
-Finally, blockchain eliminates the "middleman." In traditional systems, we pay fees to banks or clearinghouses to act as the "trusted" third party. Blockchain replaces this human trust with cryptographic proof. This reduces costs, speeds up transaction times, and provides financial access to people who may not have access to traditional banking infrastructure.
-
-In conclusion, blockchain is a foundational technology. While it began with Bitcoin, its ability to create a secure, transparent, and decentralized record of "the truth" makes it a revolutionary tool for everything from voting systems to global supply chains.</p>
-<h1>Claude -Prompting Techniques in Generative AI</h1>
-<h4>Zero-Shot Prompt</h4>
-<p> Zero-Shot Prompt Summarize the following article about “The Basics of Blockchain Technology”? Blockchain is a distributed digital ledger technology that records transactions across a network of computers in a way that is secure, transparent, and tamper-resistant. Core Concepts Structure: Data is stored in "blocks" that are cryptographically linked together in a chronological "chain." Each block contains a set of transactions, a timestamp, and a unique hash that connects it to the previous block. Decentralization: Unlike traditional databases controlled by a central authority (like a bank), blockchain is maintained by a distributed network of nodes (computers). No single entity owns or controls it. Consensus Mechanisms: To validate new transactions, the network uses agreement protocols such as Proof of Work (PoW) or Proof of Stake (PoS), ensuring all participants agree on the state of the ledger. Immutability: Once a block is added to the chain, altering it would require changing all subsequent blocks — computationally nearly impossible — making the record permanent and trustworthy. Transparency & Privacy: All transactions are visible to participants on the network, yet identities can remain pseudonymous. Key Applications
-
-Cryptocurrency (e.g., Bitcoin, Ethereum) Smart Contracts — self-executing agreements coded on the blockchain Supply Chain Management — tracking goods from origin to consumer Healthcare — secure sharing of patient records Voting Systems — tamper-proof digital elections</p>
-<h4>Few-Shot Prompt</h4>
-<p>Few-Shot Prompt Example 1 Topic: Artificial Intelligence Summary: Artificial Intelligence is a technology that enables machines to simulate human intelligence, learn from data, and perform tasks such as problem-solving and decision-making.
-
-Example 2 Topic: Cloud Computing Summary: Cloud computing allows users to store and access data and applications over the internet instead of local computers, providing flexibility, scalability, and lower costs?
-
-🔷 Core Components1. 🧱 Block Each block contains:
-
-Data — transaction details Hash — a unique cryptographic fingerprint Previous Hash — links it to the prior block Timestamp — when the block was created 2. ⛓️ Chain Blocks are linked sequentially. Altering one block breaks the entire chain, ensuring immutability.3. 🌐 Network (Nodes) A peer-to-peer network of computers that collectively validate and store the blockchain — no central authority needed.🔷 How Blockchain WorksStep 1: A transaction is initiated ↓ Step 2: Transaction is broadcast to the P2P network ↓ Step 3: Network nodes validate the transaction ↓ Step 4: Verified transaction is combined with others into a Block ↓ Step 5: Block is added to the existing chain (permanent record) ↓ Step 6: Transaction complete ✅🔷 Key PropertiesPropertyDescriptionDecentralizedNo single point of controlImmutableRecords cannot be altered or deletedTransparentVisible to all network participantsSecureCryptographic hashing protects dataTrustlessNo need for intermediaries🔷 Types of Blockchain🔓 Public Blockchain
-
-Open to anyone Examples: Bitcoin, Ethereum Fully decentralized 🔒 Private Blockchain
-
-Restricted access Controlled by an organization Examples: Hyperledger, Corda 🔐 Consortium Blockchain
-
-Shared among a group of organizations Semi-decentralized Examples: R3, Energy Web Chain 🔁 Hybrid Blockchain
-
-Combination of public and private Examples: Dragonchain, XinFin</p>
-<h4>Chain-of-Thought Prompt</h4>
-<p>Chain-of-Thought Prompt First identify the main ideas such as the definition of blockchain, how it works, key components (blocks, nodes, and hashing), and its advantages. Then think through these points step by step and organize them logically. Finally, write a clear 500-word summary explaining the basics of blockchain technology?
-
-Chain-of-Thought: Blockchain Technology Summary
-
-🧠 STEP 1: Identify the Main Ideas Before writing, let's extract the key concepts: #Main IdeaCore Point1DefinitionWhat blockchain is2How It WorksThe process of recording transactions3Key ComponentsBlocks, Nodes, Hashing4AdvantagesWhy it matters & its benefits
-
-🔄 STEP 2: Think Through Each Point Logically → Definition first — establish what blockchain is before explaining how it works → Components second — understand the building blocks (blocks, nodes, hashing) before the process → How it works third — now that we know the parts, explain how they function together → Advantages last — conclude with why it matters in the real world
-
-✍️ STEP 3: The 500-Word Summary
-
-Blockchain Technology: The Basics Explained Definition Blockchain technology is a revolutionary form of digital record-keeping that has transformed how data is stored, shared, and secured. At its core, a blockchain is a distributed digital ledger — a continuously growing list of records, called blocks, that are linked together and secured using cryptography. Unlike traditional databases managed by a central authority such as a bank or government, blockchain operates across a decentralized peer-to-peer network, meaning no single entity owns or controls it. Every participant in the network holds an identical copy of the ledger, making the system inherently transparent and resistant to manipulation.
-
-Key Components To understand blockchain, it is essential to grasp its three foundational components: 🧱 Blocks are the individual units of data in a blockchain. Each block contains a set of transaction records, a timestamp indicating when it was created, and two critical pieces of cryptographic data — its own unique hash and the hash of the previous block. This linkage is what forms the "chain" in blockchain. 🔑 Hashing is the cryptographic process that converts any input of data into a fixed-length string of characters, known as a hash or digital fingerprint. Even the smallest change in the original data produces an entirely different hash, making it virtually impossible to alter records without detection. This is the backbone of blockchain's security and immutability. 🌐 Nodes are the individual computers that participate in the blockchain network. Each node stores a full copy of the blockchain and plays a role in validating new transactions. When a new transaction is submitted, nodes work together through a consensus mechanism — such as Proof of Work or Proof of Stake — to verify its legitimacy before it is permanently added to the chain.
-
-How It Works The blockchain process follows a clear and logical sequence. First, a user initiates a transaction, such as sending cryptocurrency or signing a digital contract. This transaction is then broadcast to the network, where thousands of nodes receive and evaluate it. Once the majority of nodes reach consensus and validate the transaction, it is bundled together with other verified transactions into a new block. That block is then cryptographically sealed with a unique hash and appended to the end of the existing chain, creating a permanent and unalterable record. Because each block contains the hash of the previous block, the entire chain is interconnected — tampering with any single block would instantly invalidate every block that follows it.
-
-Advantages Blockchain offers a compelling set of advantages that explain its rapid adoption across industries: ✅ Decentralization eliminates the need for intermediaries like banks or brokers, reducing costs and increasing efficiency. ✅ Immutability ensures that once data is recorded, it cannot be altered or deleted, creating a reliable and permanent audit trail. ✅ Transparency allows all network participants to view transaction history, fostering trust between parties. ✅ Security through cryptographic hashing makes blockchain one of the most tamper-resistant data systems available today. ✅ Trustless Transactions enable two parties who have never met to exchange value or information confidently, without relying on a third party.
-
-Conclusion Blockchain technology represents a fundamental shift in how the digital world records and shares information. By combining decentralization, cryptographic security, and transparent consensus, it creates a system where trust is built into the technology itself — not dependent on any single institution or authority. From finance and healthcare to supply chains and voting systems, blockchain's potential to reshape industries is only beginning to be realized.
-
-</p>
-
-## Result
-<img width="1287" height="371" alt="560042625-a240a60a-0e2f-4255-b531-e97a181b60f1" src="https://github.com/user-attachments/assets/3364d863-5aa5-49c2-bb2a-bbfd336a9844" />
-
+# CHATGPT - PROMPTING RECHNIQUES
+<H4>A. Zero-Shot Prompting</H4>
+<H4>Prompt:</H4>
+```
+"Summarize the following article about Blockchain Technology in simple English for undergraduate students. Include its definition, working process, main features, and applications."
+
+```
+<H4>Generated Output:</H4>
+<P>Blockchain is a digital ledger that stores information in blocks connected using cryptography. It operates through a decentralized network of computers called nodes. Each block contains transaction data and a unique hash that connects it to the previous block. Nodes verify transactions using consensus mechanisms such as Proof of Work and Proof of Stake. Blockchain provides security, transparency, and immutability. It is used in cryptocurrency, healthcare, supply chain management, and smart contracts.</P>
